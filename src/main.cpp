@@ -38,7 +38,7 @@ constexpr int dbMax = 110;				// max dB wert .....
 
 
 constexpr int pinInputSignal = A7;
-constexpr uint32_t peakHoldTimeMs = 500;			// peak hold zeit
+constexpr uint32_t peakHoldTimeMs = 2000;			// peak hold zeit
 constexpr float peakReleaseLedPerSecond = 25.0f;	// preak release zeit
 
 constexpr byte pinReset = 4;
@@ -250,6 +250,7 @@ int16_t dbSend = 0;
 const float calibrationScale = 1.16f;
 const float calibrationOffset = -7.40f;
 
+// erster wert gemessen, zweiter wert sollwert des dB-meters
 const float calibrationTable[][2] = {
 	{59.0f, 65.0f},
 	{61.0f, 71.0f},
